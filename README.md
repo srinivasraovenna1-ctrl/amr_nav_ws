@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AMR Bot: ROS 2 Jazzy + Gazebo Harmonic
 
 A differential-drive autonomous mobile robot with a 360-degree LiDAR, wheel
@@ -315,3 +316,5 @@ src/
     scripts/navigate_to_pose.py
     src/navigate_to_pose.cpp
 ```
+=======
+>>>>>>> ...

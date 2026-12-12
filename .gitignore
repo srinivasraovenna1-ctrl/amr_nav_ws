@@ -1,9 +1,12 @@
 build/
 install/
 log/
-.vscode/
-.idea/
+.colcon/
 __pycache__/
 *.pyc
-*.swp
+
+# macOS files
 .DS_Store
+
+# VS Code local settings
+.vscode/
