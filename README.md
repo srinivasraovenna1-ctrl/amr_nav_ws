@@ -332,9 +332,8 @@ If Gazebo or Nav2 exited while the launch process is still present, stop the who
 
 ## Repository layout
 
-""
+```text
 amr_bot/
-│
 ├── docs/
 │   ├── images/
 │   │   ├── gazebo_warehouse.png
@@ -344,12 +343,10 @@ amr_bot/
 │   │   ├── warehouse_mapping_poster.png
 │   │   ├── system_architecture.png
 │   │   └── tf_tree.png
-│   │
 │   └── videos/
 │       └── warehouse_mapping.mp4
 │
 └── src/
-    │
     ├── amr_bot_description/
     │   ├── urdf/
     │   │   ├── amr_bot.urdf.xacro
@@ -388,7 +385,7 @@ amr_bot/
         │   └── navigate_to_pose.py
         └── src/
             └── navigate_to_pose.cpp
-""
+```
 
 ## Scope and limitations
 
