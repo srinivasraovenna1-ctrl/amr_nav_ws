@@ -332,43 +332,63 @@ If Gazebo or Nav2 exited while the launch process is still present, stop the who
 
 ## Repository layout
 
-```text
-docs/
-  images/
-    gazebo_warehouse.png
-    rviz_navigation.png
-    warehouse_map_annotated.png
-    warehouse_mapping.gif
-    warehouse_mapping_poster.png
-    system_architecture.png
-    tf_tree.png
-  videos/
-    warehouse_mapping.mp4
-src/
-  amr_bot_description/
-    urdf/amr_bot.urdf.xacro
-    urdf/inertials.xacro
-    urdf/materials.xacro
-    launch/display.launch.py
-  amr_bot_gazebo/
-    urdf/amr_bot_gazebo.urdf.xacro
-    worlds/amr_world.sdf
-    models/aws_robomaker_warehouse_*/
-    models/unmapped_box.sdf
-    config/gz_bridge.yaml
-    launch/amr_gazebo.launch.py
-  amr_bot_navigation/
-    config/nav2_params.yaml
-    config/slam_toolbox_online_async.yaml
-    launch/navigation.launch.py
-    launch/slam.launch.py
-    launch/demo.launch.py
-    maps/amr_map.pgm
-    maps/amr_map.yaml
-    rviz/slam.rviz
-    scripts/navigate_to_pose.py
-    src/navigate_to_pose.cpp
-```
+
+amr_bot/
+│
+├── docs/
+│   ├── images/
+│   │   ├── gazebo_warehouse.png
+│   │   ├── rviz_navigation.png
+│   │   ├── warehouse_map_annotated.png
+│   │   ├── warehouse_mapping.gif
+│   │   ├── warehouse_mapping_poster.png
+│   │   ├── system_architecture.png
+│   │   └── tf_tree.png
+│   │
+│   └── videos/
+│       └── warehouse_mapping.mp4
+│
+└── src/
+    │
+    ├── amr_bot_description/
+    │   ├── urdf/
+    │   │   ├── amr_bot.urdf.xacro
+    │   │   ├── inertials.xacro
+    │   │   └── materials.xacro
+    │   └── launch/
+    │       └── display.launch.py
+    │
+    ├── amr_bot_gazebo/
+    │   ├── urdf/
+    │   │   └── amr_bot_gazebo.urdf.xacro
+    │   ├── worlds/
+    │   │   └── amr_world.sdf
+    │   ├── models/
+    │   │   ├── aws_robomaker_warehouse_*/
+    │   │   └── unmapped_box.sdf
+    │   ├── config/
+    │   │   └── gz_bridge.yaml
+    │   └── launch/
+    │       └── amr_gazebo.launch.py
+    │
+    └── amr_bot_navigation/
+        ├── config/
+        │   ├── nav2_params.yaml
+        │   └── slam_toolbox_online_async.yaml
+        ├── launch/
+        │   ├── navigation.launch.py
+        │   ├── slam.launch.py
+        │   └── demo.launch.py
+        ├── maps/
+        │   ├── amr_map.pgm
+        │   └── amr_map.yaml
+        ├── rviz/
+        │   └── slam.rviz
+        ├── scripts/
+        │   └── navigate_to_pose.py
+        └── src/
+            └── navigate_to_pose.cpp
+
 
 ## Scope and limitations
 
