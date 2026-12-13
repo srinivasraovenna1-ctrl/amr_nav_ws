@@ -332,7 +332,7 @@ If Gazebo or Nav2 exited while the launch process is still present, stop the who
 
 ## Repository layout
 
-
+""
 amr_bot/
 │
 ├── docs/
@@ -388,7 +388,7 @@ amr_bot/
         │   └── navigate_to_pose.py
         └── src/
             └── navigate_to_pose.cpp
-
+""
 
 ## Scope and limitations
 
